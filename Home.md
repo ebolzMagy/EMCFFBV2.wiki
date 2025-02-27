@@ -7,10 +7,11 @@ This wiki contains guides, tutorials, and documentation for the **EMCFFBV2 proje
 2. [Firmware Installation](installation)
 3. [Examples](examples)
 4. [Hardware Setup](hardware-setup)
-5. [Axis](axis)
-6. [Motor](motor)
-7. [Buttons](buttons)
-8. [Shifter](shifter)
+5. [Axis Configuration](axis)
+6. [Buttons Configuration](buttons)
+7. [Motor Configuration](motor)
+8. [Wiring](wiring)
+9. [License Activation](licensActivation)
 
 ---
 

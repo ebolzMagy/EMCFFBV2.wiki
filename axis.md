@@ -31,11 +31,9 @@ The **Sensor Source** defines the type of sensor used to detect the position or 
 ## **Sensor Ratio**
 - Used when the sensor is not directly attached to the axis shaft. For example, if the sensor is attached to a motor and uses a **gear ratio**.
 - Formula to calculate the **Sensor Ratio**:
-Sensor Ratio = Small Gear Teeth / Big Gear Teeth
-
+    Sensor Ratio = Small Gear Teeth / Big Gear Teeth
     Example: 20T / 100T
     Sensor Ratio = 0.2
-
 
 ---
 
@@ -73,7 +71,7 @@ Sensor Ratio = Small Gear Teeth / Big Gear Teeth
 
 ## **Next Steps**
 
-➡️ Continue to [Motor Configuration](motor) for setting up motor parameters.
+➡️ Continue to [Buttons Configuration](buttons) for setting up buttons parameters.
 
 ---
 
