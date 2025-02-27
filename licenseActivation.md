@@ -14,8 +14,9 @@ The **EMCFFBV2** firmware requires a license **only to enable Force Feedback (FF
 ## **How to Activate a License**
 To activate a license, follow these steps:
 
-1. Click the **Account Button** in the **EMCFFBV2Utility**.  
-   ![Account Button](images/account-button.jpg)
+1. Click the **Account Button** in the **EMCFFBV2Utility**.  ![Account Button](images/UtilityAccount.JPG)
+
+    ![Utility License](images/UtilityLicense.JPG)
 
 2. Fill in the following details:
    - **Name**: Your name (optional). This will be displayed in the top-left corner of the utility.

@@ -11,7 +11,7 @@ This wiki contains guides, tutorials, and documentation for the **EMCFFBV2 proje
 6. [Buttons Configuration](buttons)
 7. [Motor Configuration](motor)
 8. [Wiring](wiring)
-9. [License Activation](licensActivation)
+9. [License Activation](licenseActivation)
 
 ---
 
