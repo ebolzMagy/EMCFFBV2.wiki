@@ -5,9 +5,9 @@ Welcome to the **EMCFFBV2** project! This is an advanced firmware designed to tr
 ## Supported Boards
 EMCFFBV2 is compatible with a variety of ESP32-S2 and ESP32-S3 development boards, including:
 - **LOLIN S2 Mini**  
-  ![LOLIN S2 Mini](wiki/images/LOLIN_S2_MINI.jpg)
+  ![LOLIN S2 Mini](images/LOLIN_S2_MINI.jpg)
 - **ESP32-S3 DevKit C1**  
-  ![ESP32-S3 DevKit C1](wiki/images/EPS32_S3_DEVKIT_CLONE.jpg)
+  ![ESP32-S3 DevKit C1](images/EPS32_S3_DEVKIT_CLONE.jpg)
 
 ---
 
