@@ -60,15 +60,10 @@ EMCFFBV2 is compatible with various motor driver configurations, including:
 - Uses **two PWM signals** for motor control.
 - Typically used for controlling brushed DC motors or simple stepper motors.
 
-### **3PWM**
-- Uses **three PWM signals** for motor control.
+### **EMC BLDC**
 - Supports **FOC (Field-Oriented Control)** for precise control of brushless DC (BLDC) motors.
 - Ideal for applications requiring smooth and efficient motor operation.
-
-### **6PWM**
-- Uses **six PWM signals** for motor control.
-- Supports **FOC (Field-Oriented Control)** for advanced control of brushless DC (BLDC) motors.
-- *Note: 6PWM support is currently under development.*
+- *Note: Need special motor driver, currently under development COMING SOON .*
 
 ---
 
