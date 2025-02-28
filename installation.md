@@ -36,7 +36,7 @@
     ![WebEsptool5](images/WebEsptool5.JPG)
 
 >### **Method 2: Using EMCFFBV2 Utility (Still under development, skip it for now)**
->1. Download **EMCFFBV2 Utility** from the [Releases page](https://github.com/ebolzMagy/EMCFFBV2/releases).
+<!-- >1. Download **EMCFFBV2 Utility** from the [Releases page](https://github.com/ebolzMagy/EMCFFBV2/releases).
 >2. Open the application and select your board’s COM port.
 >    ![UtilityEsptool1](images/UtilityEsptool1.JPG)
 >3. Select the correct firmware:
@@ -48,7 +48,7 @@
 >    ![UtilityEsptool3](images/UtilityEsptool3.JPG)
 >7. Open **joy.cpl** and wait for **EMCFFV2** to appear.
 >8. If **EMCFFV2** appears, wait for **EMCFFBV2 Utility** to return to the main page (this may take 30-60 seconds).
->    ![EMCFFBV2Gamepad](images/EMCFFBV2Gamepad.PNG)
+>    ![EMCFFBV2Gamepad](images/EMCFFBV2Gamepad.PNG) -->
 
 ---
 
