@@ -32,7 +32,7 @@ Here are the pre-configured examples included with EMCFFBV2:
 | **Button Box**          | Simple button panel with 128 buttons and 4 POV hats | `ButtonBox.json` | `ButtonBox.json` | Sim racing, flight sims |
 | **Gamepad**             | Standard game controller with analog sticks | `Gamepad.json` | `Gamepad.json` | General gaming |
 | **Driving Simulator**   | Steering wheel with force feedback | `Driving_S2_ABI_CS.json` | `Driving_S3_ABI_CS.json` | Racing games like Assetto Corsa, iRacing, etc. |
-| **Flight Sim Joystick** | Flight joystick with force feedback | `Flight_S2_SPI_CS.json` | `Flight_S3_SPI_CS.json` | Microsoft Flight Simulator or DCS World  |
+<!-- | **Flight Sim Joystick** | Flight joystick with force feedback | `Flight_S2_SPI_CS.json` | `Flight_S3_SPI_CS.json` | Microsoft Flight Simulator or DCS World  | -->
 
 ---
 
@@ -46,16 +46,23 @@ To load one of the pre-configured examples, follow these steps:
 4. Click **Load From File**.
 5. Choose the configuration file you want to load. Here are some examples:
    - **`ButtonBox.json`**: For a simple button box setup.
+    ![ButtonBox](images/ESP32S2ButtonBox.png)
+
    - **`Gamepad.json`**: For a standard gamepad configuration.
+    ![Gamepad](images/ESP32S2Gamepad.png)
+
    - **`Driving_S2_ABI_CS.json`**: For a driving simulator setup with:
      - **1 FFB axis** on **Axis X**.
      - **ESP32-S2** chip type (`S2`).
      - **ABI encoder** for position feedback.
      - **Current sensing (CS)** for motor control.
-   - **`Flight_S3_SPI_CS.json`**: For a flight simulator joystick setup with:
+
+     ![Driving](images/ESP32S2Driving_ABI_CS.png)
+
+   <!-- - **`Flight_S3_SPI_CS.json`**: For a flight simulator joystick setup with:
      - **ESP32-S3** chip type (`S3`).
      - **SPI magnetic encoder** for precise position tracking.
-     - **Current sensing (CS)** for motor control.
+     - **Current sensing (CS)** for motor control. -->
 6. Once the file is loaded, your device will automatically be configured according to the selected example. **The device will restart to apply the new configuration**.
 
 ---
