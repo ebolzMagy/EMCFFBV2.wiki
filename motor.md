@@ -1,6 +1,6 @@
 # Motor Configuration
 
-Click **X or Y Motor Driver** in the **EMCFFBV2Utility** to access the Motor Settings page.  ![Motor Click](images/UtilityMotorCLick.JPG)
+Click **X or Y Motor Driver** in the **EMCFFBV2Utility** to access the Motor Settings page.  ![Motor Click](images/UtilityMotorClick.JPG)
 ![Motor Settings](images/UtilityMotor1.JPG)
 ---
 
