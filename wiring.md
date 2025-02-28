@@ -17,7 +17,7 @@ This guide provides example wiring diagrams for various components used in the *
 ---
 
 ## **Wiring Analog Shifter**
-
+![Wiring Analog Shifter1](images/AnalogShifterWiring.JPG)  
 *Example wiring for an analog shifter. Adjust the pins based on your configuration.*
 
 ---
