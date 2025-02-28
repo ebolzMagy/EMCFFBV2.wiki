@@ -4,9 +4,13 @@ Welcome to the **EMCFFBV2** project! This is an advanced firmware designed to tr
 
 ## Supported Boards
 EMCFFBV2 is compatible with a variety of ESP32-S2 and ESP32-S3 development boards, including:
+
 - **LOLIN S2 Mini**  
+
   ![LOLIN S2 Mini](images/LOLIN_S2_MINI.jpg)
+
 - **ESP32-S3 DevKit C1**  
+
   ![ESP32-S3 DevKit C1](images/EPS32_S3_DEVKIT_CLONE.jpg)
 
 ---
@@ -62,8 +66,8 @@ EMCFFBV2 is compatible with various motor driver configurations, including:
 
 ### **EMC BLDC**
 - Supports **FOC (Field-Oriented Control)** for precise control of brushless DC (BLDC) motors.
-- Ideal for applications requiring smooth and efficient motor operation.
-- *Note: Need special motor driver, currently under development COMING SOON .*
+- Ideal for **DIRECT DRIVE** applications requiring smooth and efficient motor operation.
+- *Note: Need special motor driver, currently under development - COMING SOON .*
 
 ---
 
