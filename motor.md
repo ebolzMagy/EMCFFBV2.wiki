@@ -1,8 +1,7 @@
 # Motor Configuration
 
-Click **X or Y Motor Driver** in the **EMCFFBV2Utility** to access the Motor Settings page.  
-![Motor Settings](images/MotorSettings.JPG)
-
+Click **X or Y Motor Driver** in the **EMCFFBV2Utility** to access the Motor Settings page.  ![Motor Click](images/UtilityMotorCLick.JPG)
+![Motor Settings](images/UtilityMotor1.JPG)
 ---
 
 ## **Motor Status**
@@ -23,6 +22,8 @@ The Motor Status section provides real-time information about the motor and its 
 
 ## **PSU and Brake Resistor Settings**
 This section allows you to configure the power supply and brake resistor settings.
+
+![Brake Resistor](images/UtilityBrkResistor.JPG)
 
 ### **PSU Settings**
 - **PSU Voltage**: Sets the voltage of the power supply (in volts).
@@ -53,6 +54,8 @@ This section allows you to configure the power supply and brake resistor setting
 ## **Motor Configuration**
 This section allows you to configure the motor parameters.
 
+![Motor Settings2](images/UtilityMotor2.JPG)
+
 ### **PWM Driver**
 - **Mode**: Selects the motor driver mode (e.g., RC PWM, Centered PWM, PWM/DIR, etc.).
 - **Frequency**: Displays the PWM frequency in Hz.
@@ -69,6 +72,8 @@ This section allows you to configure the motor parameters.
 
 ## **Current Sense**
 This section is used to configure the current sensing settings.
+
+![Motor Csensing](images/UtilityCSensing.JPG)
 
 ### **Current Sense Settings**
 - **Sense Type**: *Not implemented yet.*
