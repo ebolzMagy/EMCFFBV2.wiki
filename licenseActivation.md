@@ -9,14 +9,21 @@ The **EMCFFBV2** firmware requires a license **only to enable Force Feedback (FF
   *Example: If you have 3 boards and want to enable FFB on all of them, you need to purchase 3 licenses.*
 - **No License Required for Non-FFB Devices**: If you are building a device that does not require Force Feedback (e.g., a gamepad or button box), no license is needed.
 
+### Free vs Full Version
+The **free version** of this project includes basic Force Feedback (FFB) effects:
+- **Desktop Spring**: Simulates a spring force centered on the desktop.
+- **Endstop**: Provides a hard stop effect at the boundaries.
+
+To unlock the **full version** with access to all FFB effects (such as constant force, sine, square, damper, inertia, and friction), please follow the steps to activate the license below.
+
 ---
 
 ## **How to Activate a License**
 To activate a license, follow these steps:
 
-1. Click the **Account Button** in the **EMCFFBV2Utility**.  ![Account Button](images/UtilityAccount.JPG)
+1. Click the **Account Button** in the **EMCFFBV2Utility**.  ![AccountButton](images/UtilityAccount.JPG)
 
-    ![Utility License](images/UtilityLicense.JPG)
+    ![UtilityLicense](images/UtilityLicense.JPG)
 
 2. Fill in the following details:
    - **Name**: Your name (optional). This will be displayed in the top-left corner of the utility.
@@ -37,6 +44,9 @@ To activate a license, follow these steps:
 - **License Key is Tied to the Board**: Each license key is unique to the **ChipID** of the board. If you flash or update the firmware you need to manually enter the license key again.
 - **Save Your License Key**: After purchasing a license, make sure to save your license key securely. You will need it to reactivate FFB after firmware updates or reflashing.
 
+---
+
+Thank you for your support! Your generosity enables us to keep creating and maintaining high-quality projects for the community.
 
 ---
 
