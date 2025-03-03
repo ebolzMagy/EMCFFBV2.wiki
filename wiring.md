@@ -53,6 +53,12 @@ This guide provides example wiring diagrams for various components used in the *
 
 ---
 
+## **Next Steps**
+
+➡️ Continue to [EMCFFB V2Utility](utility) for detailed instructions on configuring your hardware.
+
+---
+
 ### **Need Help?**
 If you have any questions or need assistance, visit the [Discussions](https://github.com/ebolzMagy/EMCFFBV2/discussions) section.
 
