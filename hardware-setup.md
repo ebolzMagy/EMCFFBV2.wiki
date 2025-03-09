@@ -39,49 +39,50 @@ EMCFFBV2 allows you to assign functions to GPIO pins using the firmware’s pin 
 ### **Pin Modes**
 | Pin Mode        | Description |
 |----------------|-------------|
-| `NO_SET`       | No function assigned |
-| `BUTTON_GND`   | Button input with ground pull-down |
-| `BUTTON_VCC`   | Button input with VCC pull-up |
-| `BUTTON_ROW`   | Matrix button row |
-| `BUTTON_COLUMN`| Matrix button column |
-| `ANALOG_AXIS`  | Analog input for joystick axes |
-| `ANALOG_TO_BUTTON` | Converts analog input to button presses |
-| `ANALOG_X_SHIFTER` | X-axis shifter input |
-| `ANALOG_Y_SHIFTER` | Y-axis shifter input |
-| `VSENSE`       | Voltage sensing input |
-| `BRAKE_RESISTOR` | Brake resistor control |
-| `ENCODER1_A`   | Encoder 1 channel A |
-| `ENCODER1_B`   | Encoder 1 channel B |
-| `ENCODER1_I`   | Encoder 1 index |
-| `ENCODER2_A`   | Encoder 2 channel A |
-| `ENCODER2_B`   | Encoder 2 channel B |
-| `ENCODER2_I`   | Encoder 2 index |
-| `DRV1_PWM_A`   | Motor driver 1, PWM A (Axis X) |
-| `DRV1_PWM_B`   | Motor driver 1, PWM B |
-| `DRV1_PWM_C`   | Motor driver 1, PWM C |
-| `DRV1_PWM_D`   | Motor driver 1, PWM D |
-| `DRV1_CSENSE_A` | Current sense input A |
-| `DRV1_CSENSE_B` | Current sense input B |
-| `DRV1_CSENSE_C` | Current sense input C |
-| `DRV1_EN`      | Motor driver 1 enable |
-| `DRV2_PWM_A`   | Motor driver 2, PWM A (Axis Y) |
-| `DRV2_PWM_B`   | Motor driver 2, PWM B |
-| `DRV2_PWM_C`   | Motor driver 2, PWM C |
-| `DRV2_PWM_D`   | Motor driver 2, PWM D |
-| `DRV2_CSENSE_A` | Current sense input A |
-| `DRV2_CSENSE_B` | Current sense input B |
-| `DRV2_CSENSE_C` | Current sense input C |
-| `DRV2_EN`      | Motor driver 2 enable |
-| `SPI_SCK`      | SPI clock |
-| `SPI_MOSI`     | SPI data out |
-| `SPI_MISO`     | SPI data in |
-| `SPI_CS_1`     | SPI chip select 1 |
-| `SPI_CS_2`     | SPI chip select 2 |
-| `I2C1_SCL`     | I2C bus 1 clock |
-| `I2C1_SDA`     | I2C bus 1 data |
-| `I2C2_SCL`     | I2C bus 2 clock |
-| `I2C2_SDA`     | I2C bus 2 data |
-| `LED_NEOPIXEL` | RGB LED control |
+| `Not Set`       | No function assigned |
+| `Button Gnd`   | Button input with ground pull-down |
+| `Button Vcc`   | Button input with VCC pull-up |
+| `Button Row`   | Matrix button row |
+| `Button Column`| Matrix button column |
+| `Analaog Axis`  | Analog input for joystick axes |
+| `Analog To Button` | Converts analog input to button presses |
+| `Analaog X Shifter` | X-axis shifter input |
+| `Analog Y Shifter` | Y-axis shifter input |
+| `Vsense`       | Voltage sensing input |
+| `Brake Resistor` | Brake resistor control |
+| `Xy Shifter Rev` | Xy shifter Reverse switch |
+| `Encoder1 A`   | Encoder 1 channel A |
+| `Encoder1 B`   | Encoder 1 channel B |
+| `Encoder1 I`   | Encoder 1 index |
+| `Encoder2 A`   | Encoder 2 channel A |
+| `Encoder2 B`   | Encoder 2 channel B |
+| `Encoder2 I`   | Encoder 2 index |
+| `Drv1 Pwm A`   | Motor driver 1, PWM A (Axis X) |
+| `Drv1 Pwm B`   | Motor driver 1, PWM B |
+| `Drv1 Pwm C`   | Motor driver 1, PWM C |
+| `Drv1 Pwm D`   | Motor driver 1, PWM D |
+| `Drv1 Csense A` | Current sense input A |
+| `Drv1 Csense B` | Current sense input B |
+| `Drv1 Csense C` | Current sense input C |
+| `Drv1 En`      | Motor driver 1 enable |
+| `Drv2 Pwm A`   | Motor driver 2, PWM A (Axis Y) |
+| `Drv2 Pwm B`   | Motor driver 2, PWM B |
+| `Drv2 Pwm C`   | Motor driver 2, PWM C |
+| `Drv2 Pwm D`   | Motor driver 2, PWM D |
+| `Drv2 Csense A` | Current sense input A |
+| `Drv2 Csense B` | Current sense input B |
+| `Drv2 Csense C` | Current sense input C |
+| `Drv2 En`      | Motor driver 2 enable |
+| `Spi Sck`      | SPI clock |
+| `Spi Mosi`     | SPI data out |
+| `Spi Miso`     | SPI data in |
+| `Spi Cs 1`     | SPI chip select 1 |
+| `Spi Cs 2`     | SPI chip select 2 |
+| `I2C1 Scl`     | I2C bus 1 clock |
+| `I2C1 Sda`     | I2C bus 1 data |
+| `I2C2 Scl`     | I2C bus 2 clock |
+| `I2C2 Sda`     | I2C bus 2 data |
+| `Led Neopixel` | RGB LED control |
 
 ### **Description of Pin Modes**
 - **LED_NEOPIXEL**: Controls RGB LEDs on buttons.
