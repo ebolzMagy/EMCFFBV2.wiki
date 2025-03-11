@@ -67,7 +67,7 @@ EMCFFBV2 is compatible with various motor driver configurations, including:
 ### **EMC BLDC**
 - Supports **FOC (Field-Oriented Control)** for precise control of brushless DC (BLDC) motors.
 - Ideal for **DIRECT DRIVE** applications requiring smooth and efficient motor operation.
-- *Note: Need special motor driver, currently under development - COMING SOON .*
+- *Note: Need special motor driver, currently under development - COMING SOON.*
 
 ---
 
@@ -81,6 +81,7 @@ Hall Current Sensors are now supported in EMCFFBV2 to enable **True Torque Contr
 - **Improved Force Feedback Response**: Eliminates drift and enhances the realism of haptic feedback.
 - **Protection Against Overcurrent**: Helps prevent excessive motor current that can cause overheating or component failure.
 - **Enhanced PID Control**: Enables more stable and precise torque control when used in conjunction with FOC.
+
 ---
 
 ## Customization
@@ -89,6 +90,33 @@ One of the key strengths of EMCFFBV2 is its **flexibility**:
 - **Customizable Buttons**: Map buttons to any function you need.
 - **Support for Various Motor Drivers**: Choose the motor driver that best fits your project.
 - **Support for Multiple Sensors**: Mix and match sensors to achieve the desired functionality.
+
+---
+
+## DirectInput Game Support
+EMCFFBV2 supports a wide range of games that utilize **DirectInput** for force feedback and control:
+
+- **American Truck Simulator**
+- **Assetto Corsa**
+- **Assetto Corsa Competizione**
+- **AutoMobilista2**
+- **City Car Driving**
+- **Dirt4** (*requires custom `device_defines.xml`*)
+- **Dirt Rally**(*requires custom `device_defines.xml`*)
+- **Dirt Rally 2.0** (*requires custom `device_defines.xml`*)
+- **Euro Truck Simulator 2**
+- **F1 2019**
+- **F1 2024**
+- **Grid (2019)**
+- **Grid AutoSport**
+- **Project Cars 1/2**
+- **RaceRoom Racing Experience (RR)**
+- **Rfactor2**
+- **Spintires**
+- **Spintires Mud Runner**
+- **Any other DirectInput FFB-supported games**
+
+These games support **DirectInput**-based force feedback effects and are compatible with EMCFFBV2 when configured correctly.
 
 ---
 
