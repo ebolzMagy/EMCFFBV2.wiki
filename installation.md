@@ -20,20 +20,28 @@
 
 ## **Step 3: Flashing the Firmware**
 
-### **Method 1: Using Adafruit WebESP Tool**
-1. Open the [Adafruit WebESP Tool](https://adafruit.github.io/Adafruit_WebSerial_ESPTool/).
-2. Select the correct **COM Port** where your board is connected.
-    ![WebEsptool1](images/WebEsptool1.JPG)
-3. Click **Erase Flash** to clear any previous firmware.
-    ![WebEsptool2](images/WebEsptool2.JPG)
-4. Click **Choose a File**, then select the correct firmware:
-   - **`EMCFFV2_ESP32S2.bin`** for **LOLIN S2 Mini**.
-   - **`EMCFFBV2_ESP32S3.bin`** for **ESP32-S3 DevKit C1**.
-    ![WebEsptool3](images/WebEsptool3.JPG)
-5. Click **Program** and wait for the process to complete.
-    ![WebEsptool4](images/WebEsptool4.JPG)
-6. Once finished, restart your board.
-    ![WebEsptool5](images/WebEsptool5.JPG)
+1. Open **EMCFFBV2Utility.exe**,wait until the install firmware button appears
+
+![Flash1](https://github.com/user-attachments/assets/6319fbbd-0015-48ea-84b6-4261c8ef7660)
+
+2. Select COM PORT, make sure COM PORT is the ESP32 bootloader PORT, click erase to delete the previous firmware, wait until the Erase process is complete.
+    
+![Flash2](https://github.com/user-attachments/assets/cc2b4af3-d079-40a7-8ca4-6db008e7437c)
+![Flash3](https://github.com/user-attachments/assets/c52f8e46-e94b-4473-9eac-e741527b9081)
+![Flash4](https://github.com/user-attachments/assets/a5e8a42b-d3fa-466b-9edd-a20061f90697)
+
+3. Select the correct firmware:
+   - **`EMCFFBV2_ESP32S2.hex`** for **LOLIN S2 Mini**.
+   - **`EMCFFBV2_ESP32S3.hex`** for **ESP32-S3 DevKit C1**.
+   Click **Flash**, wait until the flashing process is complete.
+
+![Flash5](https://github.com/user-attachments/assets/05a57b69-ffd8-4193-86c7-aa404b80a2f1)
+
+5. When the flashing process is complete, an error will appear because the board is in bootloader/download mode. Try a manual reset by pressing the reset            button on the ESP32 board, or unplug the USB cable and plug it back in. Wait until the EMCFFBV2Utility detects the EMCFFBV2 device.
+    
+![Flash6](https://github.com/user-attachments/assets/3eba3b80-f84f-4357-a0ab-832bbfc5f46a)
+
+6. If joy.cpl can detect EMCFFBV2 and the utility detects EMCFFBV2 device, such as firmware version, chip type, it means flashing is successful, for the next firmware installation there is no need to enter the bootloader, just flash it directly to the EMCFFBV2 port.
 
 >### **Method 2: Using EMCFFBV2 Utility (Still under development, skip it for now)**
 <!-- >1. Download **EMCFFBV2 Utility** from the [Releases page](https://github.com/ebolzMagy/EMCFFBV2/releases).
