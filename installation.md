@@ -43,8 +43,9 @@
 
 6. If joy.cpl can detect EMCFFBV2 and the utility detects EMCFFBV2 device, such as firmware version, chip type, it means flashing is successful, for the next firmware installation there is no need to enter the bootloader, just flash it directly to the EMCFFBV2 port.
 
+<!-- 
 >### **Method 2: Using EMCFFBV2 Utility (Still under development, skip it for now)**
-<!-- >1. Download **EMCFFBV2 Utility** from the [Releases page](https://github.com/ebolzMagy/EMCFFBV2/releases).
+>1. Download **EMCFFBV2 Utility** from the [Releases page](https://github.com/ebolzMagy/EMCFFBV2/releases).
 >2. Open the application and select your board’s COM port.
 >    ![UtilityEsptool1](images/UtilityEsptool1.JPG)
 >3. Select the correct firmware:
