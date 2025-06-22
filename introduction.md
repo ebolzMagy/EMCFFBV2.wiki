@@ -118,6 +118,17 @@ EMCFFBV2 supports a wide range of games that utilize **DirectInput** for force f
 
 These games support **DirectInput**-based force feedback effects and are compatible with EMCFFBV2 when configured correctly.
 
+To enable forcefeedback feature in codemaster games like Dirt Rally2, F1, EA SPORT WRC..etc, find device_defines.xml file, example location
+
+**F:\SteamLibrary\steamapps\common\DiRT Rally 2.0\input\devices**
+or
+**D:\SteamLibrary\steamapps\common\EA SPORTS WRC\WRC\Content\input\Windows\devices**
+
+edit with text editor like notepad, add
+
+`<device id="{8203303A-0000-0000-0000-504944564944}" name="emcffbv2" priority="100" type="wheel" />`
+then save.
+
 ---
 
 ## Getting Started
