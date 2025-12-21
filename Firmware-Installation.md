@@ -1,5 +1,22 @@
 # Firmware Installation
 
+EMCFFBV2 supports multiple hardware platforms.  
+**This page applies ONLY to ESP32-based boards.**
+
+> ⚠️ **ODRIVE MINI users:**  
+> The installation process for **ODRIVE MINI (STM32F405)** is different.  
+> Please follow the dedicated guide here:  
+> 👉 [ODRIVE MINI (STM32F405) Installation](ODRIVE-MINI)
+
+---
+
+## Supported Platforms (This Page)
+- **LOLIN S2 Mini** (ESP32-S2)
+- **ESP32-S3 DevKit C1** (ESP32-S3)
+
+---
+
+
 ## **Step 1: Prepare Your Hardware**
 1. Ensure you have one of the supported development boards:
    - **LOLIN S2 Mini** (ESP32-S2)
