@@ -119,6 +119,12 @@ Additional boards may be supported in future releases, provided they meet:
 - Stable USB stack for DirectInput FFB
 - Sufficient real-time motor control performance
 
+---
+
+## **Next Steps**
+
+➡️ Continue to [Sensor Selection Guide](Sensor-Selection-Guide)
+
 ## **Need Help?**
 If you have any questions or need assistance, feel free to visit the [Discussions](https://github.com/ebolzMagy/EMCFFBV2/discussions) section. We're here to help!
 
