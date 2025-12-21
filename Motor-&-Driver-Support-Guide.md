@@ -299,7 +299,7 @@ This mode uses one PWM signal and two direction pins, typically controlling a fu
 
 ## **Next Steps**
 
-➡️ Continue to [Firmware Installation](installation)
+➡️ Continue to [Firmware Installation](Firmware-Installation)
 
 ---
 
