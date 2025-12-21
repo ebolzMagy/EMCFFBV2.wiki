@@ -31,7 +31,7 @@ To enable Force Feedback features, please proceed to the license activation page
 1. [Supported Boards](Supported-Boards)
 2. [Sensor Selection Guide](Sensor-Selection-Guide)
 3. [Motor & Driver Selection Guide](Motor-&-Driver-Selection-Guide)
-4. [Firmware Installation](installation)
+4. [Firmware Installation](Firmware-Installation)
 5. [Hardware Setup](hardware-setup)
 6. [Axis Configuration](axis)
 7. [Buttons Configuration](buttons)
