@@ -297,3 +297,12 @@ This mode uses one PWM signal and two direction pins, typically controlling a fu
 - More FOC driver support
 - Expanded BLDC motor compatibility
 
+## **Next Steps**
+
+➡️ Continue to [Firmware Installation](installation)
+
+---
+
+### **Need Help?**
+If you have any questions or encounter issues, visit the [Discussions](https://github.com/ebolzMagy/EMCFFBV2/discussions) section or check the [FAQ](faq) for more information.
+
