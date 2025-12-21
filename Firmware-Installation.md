@@ -1,5 +1,3 @@
-# Firmware Installation
-
 EMCFFBV2 supports multiple hardware platforms.  
 **This page applies ONLY to ESP32-based boards.**
 
