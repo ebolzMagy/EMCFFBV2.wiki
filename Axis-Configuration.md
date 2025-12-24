@@ -1,15 +1,7 @@
 # Axis Configuration
 
-![UtilityAxis](images/UtilityAxis.JPG)
-
-## **Sensor Source**
-The **Sensor Source** defines the type of sensor used to detect the position or movement of an axis. The available sensor options depend on the pin configuration set in the hardware setup.
-
----
-
-## **Angle**
-- Used to set the angle if the sensor is **not an ADC**.
-- If the sensor is an ADC, the **angle will always be 360 degrees**.
+<img width="1282" alt="enterAxisCal" src="https://github.com/user-attachments/assets/deed3e7b-26ed-4ed8-961d-8d0c0fa43cb3" />
+<img width="1282" alt="axisCal" src="https://github.com/user-attachments/assets/d82fc13c-3881-4c80-b1c9-ea35799bb67a" />
 
 ---
 
@@ -20,6 +12,12 @@ The **Sensor Source** defines the type of sensor used to detect the position or 
 
 ## **Invert**
 - Reverses the direction of the sensor input.
+
+---
+
+## **CPR (Counts Per Revolution)**
+- The resolution of the sensor.
+- For encoders, **CPR = 4 x PPR (Pulses Per Revolution)**.
 
 ---
 
@@ -34,19 +32,22 @@ The **Sensor Source** defines the type of sensor used to detect the position or 
     Sensor Ratio = Small Gear Teeth / Big Gear Teeth
     Example: 20T / 100T
     Sensor Ratio = 0.2
-
----
-
-## **CPR (Counts Per Revolution)**
-- The resolution of the sensor.
-- For encoders, **CPR = 4 x PPR (Pulses Per Revolution)**.
-
 ---
 
 ## **Minimum, Center, and Maximum**
 - **Minimum**: The calibrated minimum value of the sensor.
 - **Center**: The calibrated center value of the sensor.
 - **Maximum**: The calibrated maximum value of the sensor.
+
+---
+
+## **Reset**
+- Reset to default value.
+---
+
+## **Angle**
+- Used to set the angle if the sensor is **not an ADC**.
+- If the sensor is an ADC, the **angle will always be 360 degrees**.
 
 ---
 
