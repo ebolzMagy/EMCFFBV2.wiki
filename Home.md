@@ -34,7 +34,7 @@ To enable Force Feedback features, please proceed to the license activation page
 4. [Firmware Installation](Firmware-Installation)
 5. [Hardware Setup](Hardware-Setup)
 6. [Axis Configuration](Axis-Configuration)
-7. [Buttons Configuration](buttons)
+7. [Buttons Configuration](Buttons)
 8. [Motor Configuration](motor)
 9. [Wiring](wiring)
 10. [License Activation](licenseActivation)
