@@ -36,7 +36,7 @@ You can flash the firmware using one of the following methods:
 
    The device should appear as **STM32 BOOTLOADER** in Device Manager.
 
-   <img width="1980" height="1080" alt="DFU Mode" src="https://github.com/user-attachments/assets/33b86909-f0c6-4efb-bd9c-ef8715d8f3d8" />
+   <img width="1280" alt="DFU Mode" src="https://github.com/user-attachments/assets/33b86909-f0c6-4efb-bd9c-ef8715d8f3d8" />
 
 2. Open `STM32CubeProgrammer.exe`  
    (usually located at `C:\Program Files\STM32CubeProgrammer\bin`).
@@ -44,20 +44,20 @@ You can flash the firmware using one of the following methods:
    - Select **USB**
    - Click **Connect**
 
-   <img width="950" alt="DFU Connect" src="https://github.com/user-attachments/assets/bd78c4e3-29ab-4f33-8311-c5301fa73613" />
+   <img width="1280" alt="DFU Connect" src="https://github.com/user-attachments/assets/bd78c4e3-29ab-4f33-8311-c5301fa73613" />
 
 3. **Erase the device memory**
 
-   <img width="950" height="630" alt="Erase Device" src="https://github.com/user-attachments/assets/ac08f0fd-1c66-49a0-bdab-727b2150b772" />
+   <img width="1280" alt="Erase Device" src="https://github.com/user-attachments/assets/ac08f0fd-1c66-49a0-bdab-727b2150b772" />
 
 4. Click **Open File** and select the correct firmware file located in:  
    `EMCFFBV2Utility/firmwareFiles/STM32`
 
-   <img width="950" alt="Select Firmware" src="https://github.com/user-attachments/assets/9700ad66-97fa-48bb-90d0-9ed71619dc30" />
+   <img width="1280" alt="Select Firmware" src="https://github.com/user-attachments/assets/9700ad66-97fa-48bb-90d0-9ed71619dc30" />
 
 5. Click **Download** and wait until the flashing process is completed.
 
-   <img width="950" alt="Flashing" src="https://github.com/user-attachments/assets/cf28ccd8-18b8-48b9-910c-0f080a77f248" />
+   <img width="1280" alt="Flashing" src="https://github.com/user-attachments/assets/cf28ccd8-18b8-48b9-910c-0f080a77f248" />
 
 6. After flashing is complete:
    - Wait about **10 seconds**
@@ -65,7 +65,7 @@ You can flash the firmware using one of the following methods:
 
    The device should now appear as **EMCFFBV2** in `joy.cpl`.
 
-   <img width="946" height="634" alt="Flash Complete" src="https://github.com/user-attachments/assets/5e04cc0c-a203-463c-95ed-fd9237c405ca" />
+   <img width="1280" alt="Flash Complete" src="https://github.com/user-attachments/assets/5e04cc0c-a203-463c-95ed-fd9237c405ca" />
 
 ---
 
@@ -73,13 +73,13 @@ You can flash the firmware using one of the following methods:
 
 1. Connect the **ST-LINK V2** to the ODRIVE MINI. **Do not connect the power PSU and usb type C**
 
-   <img width="936" height="1080" alt="STLINK Connection" src="https://github.com/user-attachments/assets/85f091f6-8a5c-4358-ac25-f4076c859767" />
+   <img width="1280" alt="STLINK Connection" src="https://github.com/user-attachments/assets/85f091f6-8a5c-4358-ac25-f4076c859767" />
 
 2. Open **STM32CubeProgrammer**:
    - Select **ST-LINK**
    - Click **Connect**
 
-   <img width="1562" height="699" alt="STLINK Connect" src="https://github.com/user-attachments/assets/bcec994d-eca6-4298-a255-651ba36554b3" />
+   <img width="1280" alt="STLINK Connect" src="https://github.com/user-attachments/assets/bcec994d-eca6-4298-a255-651ba36554b3" />
 
 3. Repeat **Erase** and **Download** steps as described in **Method 1**.
 
@@ -123,6 +123,8 @@ Flashing is considered successful if:
 
 ## FIRST SETUP
 
+<img width="1280" alt="enterMotor" src="https://github.com/user-attachments/assets/60af9578-615b-411e-b328-5267e003f78d" />
+
 <img width="400" alt="First Setup – ODrive Mini" src="https://github.com/user-attachments/assets/3788795a-82e5-4418-9ed2-4bfe6f50422d" />
 
 Before connecting the motor and encoder, **basic motor parameters must be configured correctly**.  
@@ -161,7 +163,7 @@ This step is **mandatory** to prevent incorrect rotation, unstable behavior, or 
 
 ## WIRING
 
-<img width="900" alt="ODRIVE Wiring Diagram" src="https://github.com/user-attachments/assets/3eb18fac-566c-4136-9e95-a092b92367e4" />
+<img width="1280" alt="ODRIVE Wiring Diagram" src="https://github.com/user-attachments/assets/3eb18fac-566c-4136-9e95-a092b92367e4" />
 
 After completing the **First Setup**, you can safely connect:
 
