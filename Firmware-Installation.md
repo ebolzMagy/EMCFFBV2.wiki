@@ -95,5 +95,5 @@ If you encounter any issues during the installation process, here are some commo
 ## **Next Steps**
 Once the firmware is installed, you can proceed to setting up and testing your device.  
 
-➡️ Continue to [Examples](examples) to see how to use EMCFFBV2 with examples. <br>
+➡️ Continue to [Hardware Setup](Hardware-Setup) for first time hardware configuration. <br>
 ➡️ Continue to [License Activation](licenseActivation) to activate the license.  
