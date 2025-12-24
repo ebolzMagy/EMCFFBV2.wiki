@@ -72,7 +72,7 @@
 
 ## **Next Steps**
 
-➡️ Continue to [Buttons Configuration](buttons) for setting up buttons parameters.
+➡️ Continue to [Buttons Configuration](Buttons) for setting up buttons parameters.
 
 ---
 
