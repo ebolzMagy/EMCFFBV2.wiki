@@ -35,7 +35,7 @@ To enable Force Feedback features, please proceed to the license activation page
 5. [Hardware Setup](Hardware-Setup)
 6. [Axis Configuration](Axis-Configuration)
 7. [Buttons Configuration](Buttons)
-8. [Motor Configuration](motor)
+8. [Motor Configuration](Motor)
 9. [Wiring](wiring)
 10. [License Activation](licenseActivation)
 11. [EMCFFBV2 Utility](utility)
