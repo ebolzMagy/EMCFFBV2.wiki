@@ -1,144 +1,241 @@
 # Hardware Setup
 
-The **EMCFFBV2** firmware allows for manual configuration of GPIO pins, enabling support for a wide range of sensors, motor drivers, and other peripherals. This flexibility allows you to create a custom hardware setup tailored to your specific needs.
+The **EMCFFBV2** firmware provides flexible GPIO configuration to support a wide range of sensors, motor drivers, and peripherals.  
+This page explains how to perform the **initial hardware setup** using the **EMCFFBV2 Utility**.
+
+> ⚠️ **Important**
+> - This page is intended **ONLY for first-time hardware setup** or **when hardware/wiring changes**
+> - If you only modify software parameters, use **Save to Flash** on System Hardware Tab
+> - Use **Save then Reboot** **only** when GPIO or peripheral configuration changes
 
 ---
 
-## **Supported Boards and Pin Mapping**
-EMCFFBV2 supports the following development boards:
+## Access Hardware Settings
+Open **Settings** by clicking the gear icon in the top-right corner.
 
-### **LOLIN ESP32-S2 Mini**
-| Pin | ADC | PWM | IO |
-|------|------|------|------|
-| 1 - 18 | ✅ | ✅ | ✅ |
+![Settings Icon](images/UtilityGearIcon.JPG)
+
+<img width="1282" alt="FirstSetup" src="https://github.com/user-attachments/assets/cded1e43-8404-4554-a310-c7207ecd646d" />
+
+---
+
+## Supported Boards & Pin Mapping
+
+### LOLIN ESP32-S2 Mini
+| GPIO | ADC | PWM | IO |
+|------|-----|-----|----|
+| 1 – 18 | ✅ | ✅ | ✅ |
 | 21+ | ❌ | ✅ | ✅ |
 
-### **ESP32-S3 DevKit C1**
-| Pin | ADC | PWM | IO |
-|------|------|------|------|
-| 1 - 18 | ✅ | ✅ | ✅ |
+### ESP32-S3 DevKit C1
+| GPIO | ADC | PWM | IO |
+|------|-----|-----|----|
+| 1 – 18 | ✅ | ✅ | ✅ |
 | 21+ | ❌ | ✅ | ✅ |
 
 ---
 
-Go to **Settings** by clicking the gear icon in the top-right corner.![Settings Icon](images/UtilityGearIcon.JPG)
-    ![Settings](images/UtilityHW.JPG)
+## ESP32 ADC Groups
 
-## **Selecting a Simulation Mode**
-Before configuring GPIO pins, select the appropriate **Simulation Mode** based on your use case:
+ESP32 platforms provide **two internal ADC groups**.  
+Correct ADC grouping is **critical**, especially when using **LOW-SIDE current sensing**.
 
-- **Gamepad Mode**: For a gamepad without force feedback (FFB) axes.
-- **Driving Mode**: For a driving simulator setup with one FFB axis on **Axis X**.
-- **Flight Mode**: For a flight simulator joystick setup with two FFB axes on **Axis X and Y**.
+| ADC Group | GPIO Range | Recommended Use |
+|----------|------------|-----------------|
+| **ADC1** | GPIO 1 – 9 | Current sensing |
+| **ADC2** | GPIO 10 – 18 | Analog sensors |
 
----
-
-## **GPIO Pin Configuration**
-EMCFFBV2 allows you to assign functions to GPIO pins using the firmware’s pin mode settings:
-
-### **Pin Modes**
-| Pin Mode        | Description |
-|----------------|-------------|
-| `Not Set`       | No function assigned |
-| `Button Gnd`   | Button input with ground pull-down |
-| `Button Vcc`   | Button input with VCC pull-up |
-| `Button Row`   | Matrix button row |
-| `Button Column`| Matrix button column |
-| `Analaog Axis`  | Analog input for joystick axes |
-| `Analog To Button` | Converts analog input to button presses |
-| `Analaog X Shifter` | X-axis shifter input |
-| `Analog Y Shifter` | Y-axis shifter input |
-| `Vsense`       | Voltage sensing input |
-| `Brake Resistor` | Brake resistor control |
-| `Xy Shifter Rev` | Xy shifter Reverse switch |
-| `Encoder1 A`   | Encoder 1 channel A |
-| `Encoder1 B`   | Encoder 1 channel B |
-| `Encoder1 I`   | Encoder 1 index |
-| `Encoder2 A`   | Encoder 2 channel A |
-| `Encoder2 B`   | Encoder 2 channel B |
-| `Encoder2 I`   | Encoder 2 index |
-| `Drv1 Pwm A`   | Motor driver 1, PWM A (Axis X) |
-| `Drv1 Pwm B`   | Motor driver 1, PWM B |
-| `Drv1 Pwm C`   | Motor driver 1, PWM C |
-| `Drv1 Pwm D`   | Motor driver 1, PWM D |
-| `Drv1 Csense A` | Current sense input A |
-| `Drv1 Csense B` | Current sense input B |
-| `Drv1 Csense C` | Current sense input C |
-| `Drv1 En`      | Motor driver 1 enable |
-| `Drv2 Pwm A`   | Motor driver 2, PWM A (Axis Y) |
-| `Drv2 Pwm B`   | Motor driver 2, PWM B |
-| `Drv2 Pwm C`   | Motor driver 2, PWM C |
-| `Drv2 Pwm D`   | Motor driver 2, PWM D |
-| `Drv2 Csense A` | Current sense input A |
-| `Drv2 Csense B` | Current sense input B |
-| `Drv2 Csense C` | Current sense input C |
-| `Drv2 En`      | Motor driver 2 enable |
-| `Spi Sck`      | SPI clock |
-| `Spi Mosi`     | SPI data out |
-| `Spi Miso`     | SPI data in |
-| `Spi Cs 1`     | SPI chip select 1 |
-| `Spi Cs 2`     | SPI chip select 2 |
-| `I2C1 Scl`     | I2C bus 1 clock |
-| `I2C1 Sda`     | I2C bus 1 data |
-| `I2C2 Scl`     | I2C bus 2 clock |
-| `I2C2 Sda`     | I2C bus 2 data |
-| `Led Neopixel` | RGB LED control |
-
-### **Description of Pin Modes**
-- **LED_NEOPIXEL**: Controls RGB LEDs on buttons.
-- **I2C1_SCL / I2C1_SDA**: First I2C bus.
-- **DRV1_PWM_A-D**: Primary PWM signal for motor control on **Axis X**.
-- **DRV1_CSENSE_A-C**: Current sensing for motor control on **Axis X**.
-- **DRV2_PWM_A-D**: Primary PWM signal for motor control on **Axis Y**.
-- **DRV2_CSENSE_A-C**: Current sensing for motor control on **Axis Y**.
-- **ENCODER1_A / ENCODER1_B**: Quadrature encoder input for motor positioning.
-
-### **Axis Sensor Configuration**
-- If **ENCODER1_A** and **ENCODER1_B** are assigned to any pins, the **ENCODER1** option will be available for all axes.
-- ADC-based sensors like **potentiometers** can only be used if the axis is **not an FFB axis**.
-
-### **Motor Driver Configuration**
-The **Driver Mode** options depend on which PWM pins are assigned:
-- **RC PWM**: Requires at least **DRV1_PWM_A**.
-- **CENTER PWM**: Requires **DRV1_PWM_A** and **DRV1_PWM_B**.
-- **PWM DIR**: Requires **DRV1_PWM_A** and **DRV1_PWM_B**.
-- **DUAL PWM**: Requires **DRV1_PWM_A** and **DRV1_PWM_B**.
-- **EMC BLDC**: Requires **DRV1_PWM_A, DRV1_PWM_B, and DRV1_PWM_C**.
-
-### **Additional Motor Parameters**
-- **Poles**: Defines the number of poles in the motor (not critical unless using **EMC BLDC** mode).
-- **Current Sense**: The **mV/A ratio** of the Hall current sensor.
-
-By configuring these settings, you can fully customize the behavior of your hardware setup to suit your specific requirements.
+<img width="430" alt="ADC1_2" src="https://github.com/user-attachments/assets/a843eca8-468d-4b5c-9de6-d7de65ba1e5a" />
 
 ---
 
-## **Troubleshooting**
-If you encounter any issues during the hardware setup, here are some common solutions:
+## WiFi Configuration (ESP32 Only)
 
-### **GPIO Pins Not Working**
-- Ensure the pins are correctly assigned in the **EMCFFBV2 Utility**.
-- Check if the pins are not being used by other peripherals.
+> 📡 **WiFi is supported ONLY on ESP32-S2 and ESP32-S3**  
+> ❌ **WiFi is NOT available on STM32F4 (ODRIVE MINI)**
 
-### **Motor Not Responding**
-- Verify the motor driver configuration and wiring.
-- Ensure the motor driver is properly powered.
+### Enable WiFi
+- Allows connection via EMCFFBV2 Utility
+- Enables monitoring and network configuration
 
-### **Sensor Not Detected**
-- Check the sensor wiring and connections.
-- Ensure the correct pin mode is selected in the **EMCFFBV2 Utility**.
+### WiFi Settings
+- **SSID**: Your local router SSID
+- **Password**: Router password
+
+### Fallback Access Point
+If the device fails to connect:
+- EMCFFBV2 automatically creates a fallback AP  
+- Default SSID: `EMCFFBV2 AP`
+---
+
+## Simulation Mode
+
+Select the simulation mode **before configuring GPIO pins**:
+
+- **Gamepad Mode**  
+  Non-FFB HID devices
+
+- **Driving Simulator Mode**  
+  One FFB axis on **Axis X**
+
+- **Flight Simulator Mode**  
+  Two FFB axes on **Axis X and Axis Y**
 
 ---
 
-## **Next Steps**
+## GPIO Pin Configuration
 
-➡️ Continue to [Axis](axis) for Axis configuration.
+### Pin Modes
+| Pin Mode | Description |
+|--------|-------------|
+| Not Set | No function assigned |
+| Button Gnd / Vcc | Button input |
+| Button Row / Column | Button matrix |
+| Analog Axis | Analog input |
+| Analog To Button | Analog → button |
+| Analog X / Y Shifter | Shifter input |
+| Vsense | Voltage sensing |
+| Brake Resistor | Brake control |
+| Encoder1 / Encoder2 A/B/I | Encoder inputs |
+| Drv1 / Drv2 PWM A–D | Motor PWM |
+| Drv1 / Drv2 Csense A–C | Current sensing |
+| Drv1 / Drv2 En | Driver enable |
+| SPI / I2C | Communication |
+| Led Neopixel | RGB LED control |
 
 ---
 
-### **Need Help?**
-If you have any questions or encounter issues, visit the [Discussions](https://github.com/ebolzMagy/EMCFFBV2/discussions) section or check the [FAQ](faq) for more information.
+## Motor Driver Configuration
+
+### Driver Modes
+| Driver Mode | Required Pins |
+|------------|----------------|
+| **1PWM 1DIR** | `DRV_PWM_A` + `DRV_PWM_B` |
+| **1PWM 2DIR** | `DRV_PWM_A` + `DRV_PWM_B` + `DRV_PWM_C` |
+| **2PWM** | `DRV_PWM_A` + `DRV_PWM_B` |
+| **3PWM (BLDC)** | `DRV_PWM_A` + `DRV_PWM_B` + `DRV_PWM_C` |
 
 ---
 
-**Happy building!** 🚀
+### Current Sense
+- **INLINE** or **LOWSIDE**
+- ⚠️ **Supported ONLY for 3PWM (BLDC motor) mode**
+- Ignored for:
+  - 1PWM1DIR
+  - 1PWM2DIR
+  - 2PWM
+
+### Motor Parameters
+- **Poles**  
+  Required only for **3PWM (BLDC)** mode
+- **Frequency**  
+  PWM switching frequency
+
+### Current Sensor Type
+- **OPAMP** – External shunt amplifier  
+  Examples: `INA240`, `DRV8301`, `DRV8320`, `DRV8323`
+- **HALL EFFECT** – Hall-based sensor  
+  Examples: `ACS712`, `ACS758`, `ACS770`
+
+| Parameter | Used When |
+|---------|-----------|
+| Ratio (mV/A) | HALL EFFECT only |
+| Shunt (Ω) | OPAMP only |
+| Gain (V/V) | OPAMP only |
+
+---
+
+## Examples (Developer Recommended)
+
+### 1. Encoder + Motor Driver (FFB Axis)
+<img width="1190" alt="SetEncoderDrv" src="https://github.com/user-attachments/assets/1ab38c5d-53fe-4f47-8aaf-e2d258b79c90" />
+
+**Best Practices**
+- Use **higher GPIO numbers** for PWM & encoder
+- Avoid using ADC pins for PWM or encoder
+- Reserve ADC pins for current sensing or analog inputs
+
+---
+
+### 2. Non-FFB Axis (Analog Only)
+<img width="1244" alt="setAnalogAxis" src="https://github.com/user-attachments/assets/0755cd4c-2141-4f24-9277-8221357c6296" />
+
+---
+
+## ⚠️ ADC Rules for LOW-SIDE Current Sensing
+
+<img width="1246" alt="setCsense" src="https://github.com/user-attachments/assets/5ab1dc23-5418-4fc4-8dd0-a3a84db31bd1" />
+<img width="1145" alt="CsenseConflicts" src="https://github.com/user-attachments/assets/1c33c445-a785-4711-ab21-816d32ae2d7e" />
+
+### LOW-SIDE Behavior
+- Csense on **ADC1** → ADC1 dedicated to current sensing
+- Csense on **ADC2** → ADC2 dedicated to current sensing
+
+❌ NOT allowed on same ADC:
+- Analog Axis
+- Vsense
+- Analog Shifter
+- Analog To Button
+
+✅ Allowed:
+- Buttons
+- PWM
+- Encoder
+- Driver Enable
+
+### INLINE Mode
+✅ No ADC restriction  
+Analog inputs and current sensing can be freely mixed
+
+---
+
+## Recommended Configuration Order
+1. Assign **current sensing pins first**
+2. Ensure all Csense pins use the **same ADC group**
+3. Reserve that ADC group for current sensing only
+4. Assign remaining GPIOs for buttons, LEDs, SPI, I2C
+
+---
+
+## Save Configuration
+After verifying all hardware settings:
+- Click **Save then Reboot**
+- Configuration is stored
+- Firmware reinitializes hardware using saved settings
+
+<img width="1276" alt="main" src="https://github.com/user-attachments/assets/b3514cbd-0915-4afc-a2bb-1f7be7c3f852" />
+
+---
+
+### ✅ Summary of Best Practices
+- Assign **current sensing first**
+- Avoid PWM & encoder on ADC pins
+- Keep LOW-SIDE sensing isolated per ADC group
+- Use INLINE sensing for maximum flexibility
+
+---
+
+### Accessing the Web Interface
+After completing WiFi configuration:
+
+1. Check the **IP address** displayed in the **EMCFFBV2 Utility**
+2. Open a web browser on:
+   - Your **computer**, or
+   - Your **mobile phone**
+3. Enter the IP address in the browser address bar
+
+> ⚠️ **Important:**  
+> The device and your browser **must be connected to the same network**.
+
+Once connected, the **EMCFFBV2 Web Interface** will be available for monitoring and basic configuration.
+
+<img width="499" height="968" alt="EMCWebUtility" src="https://github.com/user-attachments/assets/437c686c-3e65-44ba-93ca-da49233f3bfe" />
+---
+
+
+## Next Steps
+➡️ Continue to [Axis Configuration](axis)
+
+---
+
+**Happy building! 🚀**
