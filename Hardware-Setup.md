@@ -234,7 +234,7 @@ Once connected, the **EMCFFBV2 Web Interface** will be available for monitoring 
 
 
 ## Next Steps
-➡️ Continue to [Axis Configuration](axis)
+➡️ Continue to [Axis Configuration](Axis-Configuration)
 
 ---
 
