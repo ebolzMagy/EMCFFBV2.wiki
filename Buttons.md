@@ -266,7 +266,7 @@ This ensures predictable and conflict-free button behavior.
 
 ## **Next Steps**
 
-➡️ Continue to **[Motor Configuration](motor)** to set up motor parameters.
+➡️ Continue to **[Motor Configuration](Motor)** to set up motor parameters.
 
 ---
 
