@@ -97,6 +97,52 @@ These values are critical for accurate torque control and system stability.
     - Unstable motor behavior
     - Overcurrent or weak force feedback
 
+---
+
+### ⚠️ **Safety Warning – Read Carefully**
+This warning applies **ONLY when using Voltage Mode or when Current Sensing is DISABLED**.
+
+Incorrect motor parameters—**especially too LOW KV**—can cause **dangerous and unpredictable behavior**, including uncontrolled motor rotation and excessive force.
+
+> When **Current Sensing is enabled**, torque is limited by measured current and this risk is significantly reduced.
+
+
+- If **KV is set too LOW**:
+  - The motor may **spin continuously or violently**
+  - Sudden or aggressive force output
+  - Potential mechanical damage or personal injury
+  - This can be **dangerous for the user and hardware**
+  - Pull strongly in one direction
+
+---
+
+### ✅ **Recommended Safe Procedure (No Current Sensing)**
+1. **Start with a HIGH KV value** (safer, lower torque response)
+2. Gently **push then release the steering wheel by hand**
+3. If the wheel feels:
+   - **Too heavy / aggressive or self-rotating** → **KV is TOO LOW**
+   - **Light but feels damped / resistant** → **KV is TOO HIGH**
+   - **Light, smooth, and responsive** → **KV is close to optimal**
+4. **Reduce KV gradually** (small steps)
+5. Repeat until:
+   - The wheel feels **smooth and light**
+   - No self-rotation or runaway behavior occurs
+
+⚠️ **Never start with a very small KV value**
+⚠️ **Never attempt to fight or hold the motor by force**
+---
+
+### 🚨 **If the Motor Spins Uncontrollably**
+Immediately perform **ONE** of the following:
+- Press the **Emergency Stop / Kill Switch**
+- **Turn OFF the motor PSU**
+- **Reboot the device** via **System → Hardware**
+- Physically disconnect power if necessary
+
+
+
+---
+
 ### 🧠 **Why This Matters**
 - With **current sensing** → torque is controlled using **real current feedback** (high accuracy).  
 - Without **current sensing** → torque is estimated from the motor’s electrical model, so accurate parameters are essential.
