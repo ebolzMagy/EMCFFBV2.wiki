@@ -1,10 +1,10 @@
 EMCFFBV2 supports multiple hardware platforms.  
 **This page applies ONLY to ESP32-based boards.**
 
-> ⚠️ **ODRIVE MINI users:**  
-> The installation process for **ODRIVE MINI (STM32F405)** is different.  
+> ⚠️ **STM32F4 users:**  
+> The installation process for **STM32F4** is different.  
 > Please follow the dedicated guide here:  
-> 👉 [ODRIVE MINI (STM32F405) Installation](ODRIVE-MINI)
+> 👉 [STM32F4 Installation](STM32-Firmware-Installation)
 
 ---
 
