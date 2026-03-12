@@ -339,4 +339,6 @@ These methods will restore the firmware and recover the board.
 
 # Next Steps
 
-➡️ Proceed to **[First Setup](First-Setup)** to configure motor parameters before connecting hardware.
+➡️ For ODRIVE-MINI or VESC Proceed to **[ODRIVE VESC Setup](ODRIVE-VESC-Wiring-Setup)** to configure motor parameters before connecting hardware.
+➡️ Continue to [Wiring](wiring) for wiring examples.
+
