@@ -256,6 +256,87 @@ Flashing is successful if:
 
 ---
 
+# Firmware Update via EMC HID Bootloader
+
+Starting from **firmware version v0.1.0**, EMCFFBV2 includes an integrated **EMC HID Bootloader**.
+
+This means the flashing methods described above (**DFU or ST-LINK**) only need to be performed **once during the initial installation**.
+
+After the firmware is installed for the first time, future firmware updates can be performed directly through:
+
+- **EMC HID Bootloader**
+- **EMCFFBV2 Utility (GUI)**
+
+This provides a much faster and more convenient firmware update process without requiring external programming tools.
+
+---
+
+## Firmware Update Procedure
+
+### Step 1 — Open Firmware Flasher
+
+Open **EMCFFBV2 Utility**, then navigate to:
+
+```
+Settings → Firmware Flasher
+```
+<img width="1280"  alt="stm32hid1" src="https://github.com/user-attachments/assets/8d70e2af-8364-4756-88df-9e355aa2b032" />
+
+In this section:
+
+- The firmware files are automatically **listed based on the MCU detected by EMCFFBV2 Utility**.
+- Only compatible firmware versions for the detected board will be shown.
+
+---
+
+### Step 2 — Enter Bootloader Mode
+
+<img width="1280" alt="stm32hid2" src="https://github.com/user-attachments/assets/ddf44ba0-f483-42b5-a786-fc2227639a3b" />
+
+Click **Enter Bootloader**.
+
+Important behavior of the bootloader:
+
+- The bootloader has a **timeout of 10 seconds**.
+- If no flashing activity occurs within this period:
+  - The board will **automatically exit bootloader mode**
+  - The system will **restart and run the main firmware application**.
+
+---
+
+### Step 3 — Flash the Firmware
+
+<img width="1280" alt="stm32hid3" src="https://github.com/user-attachments/assets/6f4f31b6-cb0b-44e9-99ed-1d42aa95b1a5" />
+
+Once the board enters **bootloader mode**:
+
+1. Select the firmware file you want to install.
+2. Click the **Flash** button.
+3. Wait until the flashing process completes.
+
+Do **not disconnect the device during this process**.
+
+---
+
+## Important Warning
+
+If an unexpected interruption occurs during flashing, such as:
+
+- USB cable unplugged
+- Power loss
+- System crash
+
+the board may enter a **semi-bricked state** where the main firmware cannot start.
+
+In this situation, the firmware must be reinstalled using one of the **low-level flashing methods**:
+
+- **DFU Bootloader**
+- **ST-LINK programmer**
+
+These methods will restore the firmware and recover the board.
+
+---
+
 # Next Steps
 
 ➡️ Proceed to **[First Setup](First-Setup)** to configure motor parameters before connecting hardware.
