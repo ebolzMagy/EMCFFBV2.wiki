@@ -1,57 +1,116 @@
 # License Activation
 
-The **EMCFFBV2** firmware requires a license **only to enable Force Feedback (FFB) functionality**. Each **ESP32 board** requires its own license, unlike EMCFFBV1, where the license was tied to a single computer processor.
+EMCFFBV2 uses a **modular licensing model**:
 
-**EMCFFBV1 LICENSE cannot be used in EMCFFBV2 because of different projects and different licensing systems!**
+- ✅ **LITE** — free, no license required (limited features)
+- 🔒 **PRO** — license required to unlock the full feature set (all FFB effects, unlimited axes/buttons, XY shifter, custom pinout, no current limit)
 
-### **Key Points**
-- **One License per Board**: If you have multiple boards and want to enable Force Feedback on all of them, you need to purchase a separate license for each board.  
-  *Example: If you have 3 boards and want to enable FFB on all of them, you need to purchase 3 licenses.*
-- **No License Required for Non-FFB Devices**: If you are building a device that does not require Force Feedback (e.g., a gamepad or button box), no license is needed.
+> ℹ️ **FFB is available in LITE too** — but with filters disabled and hardware limits. See [Home → LITE vs PRO](Home#-licensing--lite-vs-pro) for the full comparison.
 
-### Free vs Full Version
-The **free version** of this project includes basic Force Feedback (FFB) effects:
-- **Desktop Spring**: Simulates a spring force centered on the desktop.
-- **Endstop**: Provides a hard stop effect at the boundaries.
+**Each board requires its own license.** If you have 3 boards and want PRO on all of them, you need 3 licenses.
 
-To unlock the **full version** with access to all FFB effects (such as constant force, sine, square, damper, inertia, and friction), please follow the steps to activate the license below.
+> ⚠️ **EMCFFBV1 licenses are NOT compatible** with EMCFFBV2 — different projects, different licensing systems.
 
 ---
 
-## **How to Activate a License**
-To activate a license, follow these steps:
+## 🔑 How to Activate a PRO License
 
-1. Click the **Account Button** in the **EMCFFBV2Utility**.  ![AccountButton](images/UtilityAccount.JPG)
+1. Open **EMCFFBV2 Utility** and click the **Account icon** at the bottom of the left navbar.
 
-    ![UtilityLicense](images/UtilityLicense.JPG)
+   ![UtilityLicense](images/UtilityLicense.PNG)
 
-2. Fill in the following details:
-   - **Name**: Your name (optional). This will be displayed in the top-left corner of the utility.
-   - **Email**: Your email address (optional).
+2. Fill in the following (both optional — only used for display and license delivery):
+   - **Name** — shown in the top-left corner of the Utility
+   - **Email** — used to send your license key
 
-3. Copy the **ChipID** displayed in the utility.
+3. Copy the **ChipID** shown in the Utility. This uniquely identifies your board.
 
-4. Send a minimum donation of **10 USD** (subject to change) to [paypal.me/ebolzmagy](https://paypal.me/ebolzmagy).  
-   Include a confirmation message with your **ChipID** and email address to [facebook.com/EMCDeveloper](https://facebook.com/EMCDeveloper).
+4. Send a minimum donation of **10 USD** using one of the payment methods below.  
+   **Include your ChipID and email** in the payment note / message.
 
-5. You will receive a **License Key** via email. Copy this key into the **License Key** box in the utility.
+5. Send your **payment confirmation** (proof of payment, ChipID, and email) to **one of the contacts below**.
 
-6. If the license is valid, the board will restart, and **full Force Feedback features will be activated**.
+6. You will receive your **License Key** via email.
 
----
+7. Paste the **License Key** into the box in the Utility and confirm.
 
-## **Important Notes**
-- **License Key is Tied to the Board**: Each license key is unique to the **ChipID** of the board. If you flash or update the firmware you need to manually enter the license key again.
-- **Save Your License Key**: After purchasing a license, make sure to save your license key securely. You will need it to reactivate FFB after firmware updates or reflashing.
+8. If the license is valid, the board will restart and **all PRO features will be unlocked**.
 
 ---
 
-Thank you for your support! Your generosity enables us to keep creating and maintaining high-quality projects for the community.
+## 💳 Payment Methods
+
+### PayPal (10 USD minimum)
+👉 [paypal.me/ebolzmagy](https://paypal.me/ebolzmagy)
+
+### Crypto — USDT (10 USDT minimum)
+
+| | |
+|---|---|
+| **Network** | TRON (TRC20) |
+| **Address** | `TP8wkEfvLid4JUjcouhjYUpGywRXJxVSan` |
+
+![TRX QR](images/USDT_TRX_QR.png)
+
+> ⚠️ **Use TRC20 only.** Sending on any other network (ERC20, BEP20, etc.) will result in **permanent loss of funds**.  
+> 💡 **Tip:** Copy the address above — or scan the QR code — and double-check both the **network** and the **full address** before confirming the transaction. TRC20 transfers are irreversible.
 
 ---
 
-### **Need Help?**
-If you have any questions or need assistance, visit the [Discussions](https://github.com/ebolzMagy/EMCFFBV2/discussions) section.
+## 📬 Send Your Payment Confirmation
+
+After payment, send the following to **either contact below**:
+
+- Your **ChipID**
+- Your **email address**
+- **Proof of payment** (PayPal receipt screenshot, or **TXID** for crypto)
+
+### Contacts
+
+| Platform | Link |
+|---|---|
+| 📧 **Email** | [ebolz.magy@gmail.com](mailto:ebolz.magy@gmail.com) |
+| 📘 **Facebook** | [facebook.com/EMCDeveloper](https://facebook.com/EMCDeveloper) |
+
+> 💡 **Tip:** Email is usually the fastest way to reach us. Include all required info in a single message to speed up processing.
+
+---
+
+## ⚠️ Important Notes
+
+### License is tied to the board
+Each license key is bound to the **ChipID** of a specific board. It cannot be transferred to another board.
+
+### ESP32-S3 — License must be re-entered after every flash
+On **ESP32-S3**, the license key is **not persisted across firmware flashes**.  
+➡️ You must re-enter your license key **after every firmware update or reflash**.
+
+### STM32 — License persists after v0.1.3 clean flash
+If you performed the **one-time clean flash to v0.1.3** (see [Installation → Part 2](Installation#part-2--stm32f4-installation)), your license is **preserved across future updates**.
+
+### Save your license key
+Store your license key somewhere safe — you will need it to reactivate PRO after reflashing (especially on ESP32).
+
+---
+
+## 🆓 When You Don't Need a License
+
+If your project **does not require PRO features**, no license is needed. LITE is fully functional for:
+
+- Basic FFB (spring, endstop, and other effects — filters disabled)
+- Up to 3 axes (1 FFB + 2 regular)
+- Up to 2 buttons
+- Fixed pinout
+- Motor current limited to 5 A
+
+See [Home → LITE vs PRO](Home#-licensing--lite-vs-pro) for the full feature table.
+
+---
+
+## 💬 Need Help?
+
+Questions about licensing, payments, or activation?
+👉 [GitHub Discussions](https://github.com/ebolzMagy/EMCFFBV2/discussions)
 
 ---
 
