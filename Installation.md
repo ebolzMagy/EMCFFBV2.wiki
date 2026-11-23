@@ -12,17 +12,16 @@ This guide covers **everything you need to get EMCFFBV2 running**:
 
 ## 📋 Firmware Files
 
-All firmware files are located in the extracted utility package:
+All firmware files are located in the extracted utility package (e.g., `Documents/EMCFFBV2Utility/firmware/`):
 
-Documents/EMCFFBV2Utility/firmware/
-├── ESP32/
-│ └── EMCFFBV2_ESP32S3_xxx.hex
-└── STM32/
-├── EMCFFBV2_BLACK_F407VE_xxx.hex
-├── EMCFFBV2_F401CCU6_xxx.hex
-├── EMCFFBV2_F411CEU6_xxx.hex
-├── EMCFFBV2_ODRIVE_MINI_ENCODER_xxx.hex
-└── EMCFFBV2_ODRIVE_MINI_AS5047_xxx.hex
+| Board | Firmware File |
+| :--- | :--- |
+| **ESP32-S3** | `ESP32/EMCFFBV2_ESP32S3_xxx.hex` |
+| **Black F407VE** | `STM32/EMCFFBV2_BLACK_F407VE_xxx.hex` |
+| **BlackPill F401** | `STM32/EMCFFBV2_F401CCU6_xxx.hex` |
+| **BlackPill F411** | `STM32/EMCFFBV2_F411CEU6_xxx.hex` |
+| **ODrive Mini (Encoder)** | `STM32/EMCFFBV2_ODRIVE_MINI_ENCODER_xxx.hex` |
+| **ODrive Mini (AS5047)** | `STM32/EMCFFBV2_ODRIVE_MINI_AS5047_xxx.hex` |
 
 
 
@@ -50,7 +49,7 @@ Documents/EMCFFBV2Utility/firmware/
 
 1. Go to the [Releases page](https://github.com/ebolzMagy/EMCFFBV2/releases).
 2. Download the latest package and extract it.
-3. Inside the extracted folder, open the **`firmwareFiles`** directory.
+3. Inside the extracted folder, open the **`Documents/EMCFFB2Utility/firwmare`** directory.
 
 ---
 
@@ -159,7 +158,15 @@ Because of this:
 If DFU mode is unstable or not detected, it is **strongly recommended to use ST-LINK flashing instead**.
 
 **Black F407VE:**  
-Similar procedure — hold **BOOT0**, pulse **RESET**, release **BOOT0**. Check your board's silkscreen.
+Unlike the BlackPill, this board usually does not have a dedicated BOOT0 button. To enter DFU mode:
+1. Locate the **BT0** (BOOT0) jumper pins on the board.
+2. Connect the **BT0** jumper to **3.3V**.
+3. Press and release the **RST** button. *(If the board is unpowered, simply plug in the USB cable after moving the jumper).*
+4. The device should now appear as **STM32 BOOTLOADER** in Device Manager.
+5. ⚠️ **Important:** After flashing is complete, **remove the jumper from 3.3V and connect it back to GND** (or remove it entirely if your board has a built-in pull-down resistor). If left at 3.3V, the board will boot into bootloader mode every time it is powered on.
+
+**FLIPSKY VESC 4.2:**  
+*(🚧 Coming Soon — Support and wiring guide for the VESC 4.2 will be added in a future update).*
 
 
 
