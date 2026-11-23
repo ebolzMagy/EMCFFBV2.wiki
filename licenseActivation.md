@@ -17,7 +17,7 @@ EMCFFBV2 uses a **modular licensing model**:
 
 1. Open **EMCFFBV2 Utility** and click the **Account icon** at the bottom of the left navbar.
 
-   ![UtilityLicense](images/UtilityLicense.PNG)
+   ![UtilityLicense](images/UtilityLicense.png)
 
 2. Fill in the following (both optional — only used for display and license delivery):
    - **Name** — shown in the top-left corner of the Utility
