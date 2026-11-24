@@ -12,6 +12,28 @@ EMCFFBV2 uses a **modular licensing model**:
 > ⚠️ **EMCFFBV1 licenses are NOT compatible** with EMCFFBV2 — different projects, different licensing systems.
 
 ---
+⚠️ Activate Your License ONLY After Your Hardware Is Fully Working
+Do not purchase or activate a license as a way to "fix" a problem. A license unlocks software features — it does not repair, detect, or compensate for faulty hardware, wrong wiring, bad firmware, or misconfiguration.
+
+Before you activate PRO, you must confirm that your build is already working correctly in LITE mode:
+
+✅ All encoders work — every encoder responds, counts in the right direction, and does not skip or jitter.
+
+✅ All FFB effects work in LITE — spring, endstop, and the other effects available in LITE behave as expected (filters are disabled in LITE — this is normal, not a fault).
+
+✅ All buttons and axes respond — every input you wired is detected and mapped correctly.
+
+✅ The board runs stably — no random disconnects, no resets, no overheating, no USB dropouts.
+
+Then test it in a real game — for hours, and ideally for several days — before you activate. Run it through long sessions, repeated power cycles, and different games. Only activate PRO once you are confident the hardware itself is solid.
+
+🚫 A license will NOT solve these problems. If an encoder is not working, FFB feels wrong, or the board disconnects, activating PRO will change none of that. The problem is in the hardware, wiring, firmware, or configuration — and it must be fixed first.
+
+💡 Rule of thumb: if it does not work in LITE, it will not work in PRO. PRO only adds features (all FFB effects, unlimited axes/buttons, XY shifter, custom pinout, no current limit) — it does not change whether your hardware works.
+
+Licenses are tied to the board and are non-refundable once issued. Please make sure your hardware is fully functional before paying.
+
+---
 
 ## 🔑 How to Activate a PRO License
 
